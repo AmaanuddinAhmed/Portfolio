@@ -1,0 +1,76 @@
+.section { padding: 5rem 2rem; }
+.inner { max-width: var(--max); margin: 0 auto; }
+
+.label {
+  font-family: var(--mono);
+  font-size: 0.75rem; color: var(--ink3);
+  letter-spacing: 0.12em; text-transform: uppercase;
+  margin-bottom: 2.5rem;
+}
+
+.wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.left h2 {
+  font-family: var(--serif);
+  font-size: 2.4rem; line-height: 1.15;
+  letter-spacing: -0.02em; margin-bottom: 1rem;
+}
+.left p { color: var(--ink2); margin-bottom: 2rem; font-size: 1rem; }
+
+.contactLinks { display: flex; flex-direction: column; gap: 0.75rem; }
+
+.contactLink {
+  display: flex; align-items: center; gap: 0.75rem;
+  color: var(--ink2); font-size: 0.9rem; transition: color 0.2s;
+}
+.contactLink:hover { color: var(--ink); }
+
+.icon {
+  width: 36px; height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--mono); font-size: 0.85rem; flex-shrink: 0;
+  transition: background 0.2s;
+}
+.contactLink:hover .icon { background: var(--surface2); }
+
+.form { display: flex; flex-direction: column; gap: 1rem; }
+.group { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.group label {
+  font-size: 0.8rem; font-family: var(--mono);
+  color: var(--ink3); letter-spacing: 0.06em; text-transform: uppercase;
+}
+
+.group input, .group textarea {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem; color: var(--ink);
+  outline: none; resize: vertical;
+  transition: border-color 0.2s, background 0.3s;
+}
+.group textarea { min-height: 120px; }
+.group input:focus, .group textarea:focus { border-color: var(--ink2); }
+
+.submit {
+  background: var(--ink); color: var(--bg);
+  border: none; border-radius: 100px;
+  padding: 0.75rem 2rem;
+  font-size: 0.9rem; font-weight: 500;
+  cursor: pointer; align-self: flex-start;
+  transition: background 0.2s, transform 0.15s;
+}
+.submit:hover { opacity: 0.85; transform: translateY(-1px); }
+.submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+.sent   { background: #3a6b3a !important; }
+.error  { background: #8b2a2a !important; }
+
+@media (max-width: 700px) { .wrap { grid-template-columns: 1fr; } }

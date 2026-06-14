@@ -1,0 +1,30 @@
+.section { padding: 5rem 2rem; border-bottom: 1px solid var(--line); }
+.inner { max-width: var(--max); margin: 0 auto; }
+
+.label {
+  font-family: var(--mono);
+  font-size: 0.75rem; color: var(--ink3);
+  letter-spacing: 0.12em; text-transform: uppercase;
+  margin-bottom: 2.5rem;
+}
+
+.list { display: flex; flex-direction: column; }
+
+.item {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2rem;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s;
+}
+.item:last-child { border-bottom: none; }
+
+.period { font-family: var(--mono); font-size: 0.78rem; color: var(--ink3); padding-top: 0.2rem; }
+
+.content h3 { font-size: 1.05rem; font-weight: 500; color: var(--ink); margin-bottom: 0.2rem; }
+.company { font-size: 0.9rem; color: var(--ink2); margin-bottom: 0.6rem; }
+.company strong { color: var(--ink); }
+.content p:last-child { font-size: 0.9rem; color: var(--ink3); line-height: 1.65; }
+
+@media (max-width: 700px) { .item { grid-template-columns: 1fr; gap: 0.5rem; } }

@@ -1,0 +1,39 @@
+.section { padding: 5rem 2rem; border-bottom: 1px solid var(--line); }
+.inner { max-width: var(--max); margin: 0 auto; }
+
+.label {
+  font-family: var(--mono);
+  font-size: 0.75rem; color: var(--ink3);
+  letter-spacing: 0.12em; text-transform: uppercase;
+  margin-bottom: 2.5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  overflow: hidden;
+}
+
+.card {
+  background: var(--surface);
+  padding: 1.5rem;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: background 0.2s;
+}
+.card:hover { background: var(--surface2); }
+
+.icon { font-family: var(--mono); font-size: 1.2rem; margin-bottom: 0.8rem; color: var(--ink); }
+.card h3 { font-size: 0.9rem; font-weight: 500; margin-bottom: 0.6rem; color: var(--ink); }
+.card p { font-size: 0.82rem; color: var(--ink3); line-height: 1.6; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.9rem; }
+.tag {
+  font-family: var(--mono);
+  font-size: 0.72rem; color: var(--ink2);
+  background: var(--surface2);
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+}
