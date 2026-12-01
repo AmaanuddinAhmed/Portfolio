@@ -52,7 +52,14 @@ export const skills = [
     icon: "</>",
     name: "Frontend",
     desc: "Web interfaces built with React, Next.js and Angular.",
-    tags: ["React", "Next.js", "Angular", "TypeScript", "JavaScript", "Bootstrap"],
+    tags: [
+      "React",
+      "Next.js",
+      "Angular",
+      "TypeScript",
+      "JavaScript",
+      "Bootstrap",
+    ],
   },
   {
     icon: "{ }",
@@ -82,6 +89,8 @@ export const projects = [
     desc: "My MCA capstone: a full-stack platform that recommends collaborators from profile and live context (needs, activity, availability), with Google OAuth and JWT auth, connection requests, messaging, an opt-in map, and an admin dashboard. Two-stage ranking: candidate generation in Next.js, then a stateless FastAPI scoring service comparing a profile-only baseline against a context-aware mode, with sentence-embedding (all-MiniLM-L6-v2) matching and plain-language reasons for each recommendation. Includes an evaluation framework (blind user ratings, precision, NDCG, bootstrap confidence intervals) and parity tests showing the Python scorer reproduces the original TypeScript results. Deployed on Vercel, Render, and MongoDB Atlas.",
     badge: "Capstone",
     tags: ["Next.js", "FastAPI", "MongoDB", "Full-Stack"],
+    link: "https://contexa-one.vercel.app/",
+    repo: "https://github.com/AmaanuddinAhmed/Contexa",
   },
   {
     title: "DriftGuard — Security Control Drift Detection",
@@ -96,12 +105,16 @@ export const projects = [
     desc: "A full-stack trading platform split into three services (marketing site, trading dashboard, Express API) with JWT authentication in httpOnly cookies and per-user data scoping across holdings, positions, and orders. Market data from the Twelve Data API is fetched through a server-side proxy with in-memory caching, keeping the API key off the client and avoiding redundant calls on a rate-limited free tier. Joi validation on auth and order endpoints; deployed on Vercel, Render, and MongoDB Atlas as three independent services.",
     badge: "Deployed",
     tags: ["React", "Node.js", "MongoDB", "Full-Stack"],
+    link: "https://zenvest-frontend.vercel.app/",
+    repo: "https://github.com/AmaanuddinAhmed/Zenvest",
   },
   {
     title: "StaySphere — Airbnb-Style Property Listing Platform",
     desc: "A full-stack property rental platform with listing CRUD, Cloudinary-backed image uploads, and a review/rating system with cascading delete cleanup. Passport.js session-based authentication with flash messages and ownership-based authorization, so only listing owners and review authors can edit or delete their content. Server-side validation with Joi and centralized error handling through custom Express middleware.",
     badge: "Project",
     tags: ["Node.js", "MongoDB", "Full-Stack"],
+    link: "https://staysphere-mm3n.onrender.com/",
+    repo: "https://github.com/AmaanuddinAhmed/StaySphere",
   },
   {
     title: "E-Swachhta — An Online Waste Management Solution",
