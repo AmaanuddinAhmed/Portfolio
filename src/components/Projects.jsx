@@ -62,7 +62,14 @@ export default function Projects() {
                     <span className={styles.dot} />
                     <span className={styles.dot} />
                   </div>
-                  <a href={p.link} className={styles.link}>View project →</a>
+                  <div style={{ display: "flex", gap: "1rem" }}>
+                    {p.link && (
+                      <a href={p.link} className={styles.link} target="_blank" rel="noreferrer">Live demo →</a>
+                    )}
+                    {p.repo && (
+                      <a href={p.repo} className={styles.link} target="_blank" rel="noreferrer">Code →</a>
+                    )}
+                  </div>
                 </div>
               </div>
             </div>
